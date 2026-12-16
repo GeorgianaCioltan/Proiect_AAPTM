@@ -4,7 +4,7 @@
 * **Fază:** Implementare Cod & Analiză Performanță (Python)
 * **Fișier recomandat:** `benchmark_si_grafice.py`
 * **Dependențe:** `quickselect.py` (Task 1), `baseline_si_date.py` (Task 2) și biblioteca `matplotlib`
-* **Status Kanban:** `To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Done`
+* **Status Kanban:** `Done` (`To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Done`)
 
 ## 1. Obiectivul Task-ului
 
@@ -143,8 +143,8 @@ if __name__ == "__main__":
 
 Bifează înainte de a muta cardul în **Done** pe Kanban:
 
-* [ ] Timpii sunt măsurați folosind `time.perf_counter()` și mediați peste minim 3 rulări.
-* [ ] Benchmark-ul rulează pe toate cele 4 dimensiuni: $10^3, 10^4, 10^5, 10^6$.
-* [ ] Sunt testate toate cele 3 seturi de date (Aleator uniform, Deja sortat, Multe duplicate).
-* [ ] Validarea `assert med_qs == med_sort` trece pentru toate rulările.
-* [ ] Graficul `grafic_comparatie_mediana.png` este generat clar, cu titluri, etichete pe axe și legendă.
+* [x] Timpii sunt măsurați folosind `time.perf_counter()` și mediați peste minim 3 rulări.
+* [x] Benchmark-ul rulează pe toate cele 4 dimensiuni: $10^3, 10^4, 10^5, 10^6$.
+* [x] Sunt testate toate cele 3 seturi de date (Aleator uniform, Deja sortat, Multe duplicate).
+* [x] Validarea `assert med_qs == med_sort` trece pentru toate rulările.
+* [x] Graficul `grafic_comparatie_mediana.png` este generat clar, cu titluri, etichete pe axe și legendă.
