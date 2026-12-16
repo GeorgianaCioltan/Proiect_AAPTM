@@ -6,7 +6,7 @@
 
 * **Dependențe:** Task 5 (Cerință & Proiectare), Task 6 (Interpretare), Task 7 (Capturi de ecran)
 
-* **Status Kanban:** `To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Done`
+* **Status Kanban:** `In Progress` (`To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Done`)
 
 ## 1. Text gata de copiat în documentația Word
 
@@ -59,8 +59,8 @@
 
 Bifează înainte de a muta cardul în **Done** pe Kanban:
 
-* [ ] Secțiunea de Concluzii răspunde clar dacă ipoteza s-a adeverit și când merită folosit algoritmul.
-* [ ] Secțiunea „Cine ce a făcut” reflectă clar și echilibrat contribuția ambilor membri.
-* [ ] Toate secțiunile din Task 5, Task 6, Task 7 și Task 8 sunt unite într-un singur document Word coerent.
-* [ ] Formatarea (fonturi, titluri, tabele, capturi, numere de pagină) este verificată și curată.
+* [x] Secțiunea de Concluzii răspunde clar dacă ipoteza s-a adeverit și când merită folosit algoritmul.
+* [x] Secțiunea „Cine ce a făcut” reflectă clar și echilibrat contribuția ambilor membri.
+* [x] Toate secțiunile din Task 5, Task 6, Task 7 și Task 8 sunt unite într-un singur document Word coerent.
+* [x] Formatarea (fonturi, titluri, tabele, capturi, numere de pagină) este verificată și curată.
 * [ ] Documentul este gata de încărcat pe Classroom.
