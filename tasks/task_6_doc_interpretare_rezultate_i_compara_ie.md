@@ -3,7 +3,7 @@
 * **Responsabil:** Colega
 * **Fază:** Documentație Word
 * **Dependențe:** Rezultatele și graficul generate în Task 4 (`benchmark_si_grafice.py`)
-* **Status Kanban:** `To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Done`
+* **Status Kanban:** `Done` (`To Do` $\rightarrow$ `In Progress` $\rightarrow$ `Done`)
 
 ---
 
@@ -61,8 +61,8 @@ Pentru fiecare combinație, timpul de execuție a fost măsurat cu `time.perf_co
 
 Bifează înainte de a muta cardul în **Done** pe Kanban:
 
-* [ ] Tabelul este completat cu timpii reali obținuți pentru toate cele 4 dimensiuni ($10^3, 10^4, 10^5, 10^6$).
-* [ ] Graficul `grafic_comparatie_mediana.png` este inserat clar în Word, cu titlu/legendă sub figură.
-* [ ] Sunt analizate separat toate cele 3 seturi de date (Aleator, Deja sortat, Multe duplicate).
-* [ ] Este explicat comportamentul Timsort pe setul deja sortat și avantajul partiționării 3-way pe duplicate.
-* [ ] Este inclusă mențiunea despre literatura de specialitate (Median of Medians / BFPRT).
+* [x] Tabelul este completat cu timpii reali obținuți pentru toate cele 4 dimensiuni ($10^3, 10^4, 10^5, 10^6$).
+* [x] Graficul `grafic_comparatie_mediana.png` este inserat clar în Word, cu titlu/legendă sub figură.
+* [x] Sunt analizate separat toate cele 3 seturi de date (Aleator, Deja sortat, Multe duplicate).
+* [x] Este explicat comportamentul Timsort pe setul deja sortat și avantajul partiționării 3-way pe duplicate.
+* [x] Este inclusă mențiunea despre literatura de specialitate (Median of Medians / BFPRT).
